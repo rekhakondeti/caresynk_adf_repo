@@ -1,13 +1,21 @@
 {
 	"name": "LS_AzureDatabricks",
-	"type": "Microsoft.DataFactory/factories/linkedservices",
 	"properties": {
 		"annotations": [],
 		"type": "AzureDatabricks",
 		"typeProperties": {
 			"domain": "https://adb-7405605198266969.9.azuredatabricks.net",
-			"existingClusterId": "1228-210534-l6aelqey",
-			"encryptedCredential": "ew0KICAiVmVyc2lvbiI6ICIyMDE3LTExLTMwIiwNCiAgIlByb3RlY3Rpb25Nb2RlIjogIktleSIsDQogICJTZWNyZXRDb250ZW50VHlwZSI6ICJQbGFpbnRleHQiLA0KICAiQ3JlZGVudGlhbElkIjogIkRBVEFGQUNUT1JZQDc0RURGNUMwLTZDMzMtNDdFRi04NDEyLUVENERBRTYxREM2Q18yMTBhOTc0YS01MTIzLTQ3ZjUtYmUzYS01ZjBlODQ2NGYxY2UiDQp9"
+			"accessToken": {
+				"type": "AzureKeyVaultSecret",
+				"store": {
+					"referenceName": "LS_AzureKeyVault",
+					"type": "LinkedServiceReference"
+				},
+				"secretName": "adb-token",
+				"secretVersion": "33ac86051869436080da8491be6422ea"
+			},
+			"existingClusterId": "1228-210534-l6aelqey"
 		}
-	}
+	},
+	"type": "Microsoft.DataFactory/factories/linkedservices"
 }
