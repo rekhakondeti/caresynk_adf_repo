@@ -3,7 +3,7 @@
 	"properties": {
 		"activities": [
 			{
-				"name": "Read Source tables list",
+				"name": "Read Source Tables list",
 				"type": "Lookup",
 				"dependsOn": [],
 				"policy": {
@@ -36,7 +36,7 @@
 				"type": "ForEach",
 				"dependsOn": [
 					{
-						"activity": "Read Source tables list",
+						"activity": "Read Source Tables list",
 						"dependencyConditions": [
 							"Succeeded"
 						]
